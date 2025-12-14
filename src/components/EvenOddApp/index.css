@@ -1,0 +1,25 @@
+.conatiner {
+  background-image: linear-gradient(#ff6e7f, #bfe9ff);
+  padding: 30px;
+  /* margin: 100px; */
+  border-radius: 13px;
+  text-align: center;
+}
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+button{
+    background-color: white;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    border-radius: 12px;
+    padding: 10px;
+    font-weight: bold;
+}
+button:active{
+    background-color: rgb(254, 247, 247);
+}
